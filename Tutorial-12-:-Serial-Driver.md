@@ -1,6 +1,6 @@
 In Morey_os Serial.h is the driver that we are going to learn about. In order to use this driver we need to include header file :
 
-#include "Serial.h"
+**#include "Serial.h"**
 
 Please note S is capital, while all other letters are in small letters.
 
