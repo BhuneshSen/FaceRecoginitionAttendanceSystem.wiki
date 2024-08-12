@@ -6,7 +6,7 @@ Please note S is capital, while all other letters are in small letters.
 
 Serial driver supports following functions :
 
-Serial.begin(baud_rate,SERIAL_8N1);
-Serial.available()
-Serial.read()
-Serial.constPrintln("Output String");
+* Serial.begin(baud_rate,SERIAL_8N1)
+* Serial.available()
+* Serial.read()
+* Serial.constPrintln("Output String");
